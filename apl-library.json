@@ -1,20 +1,20 @@
 {
-  "name": "aqdefreader",
-  "package": "aqdefreader",
-  "version": "1.0.0",
-  "title": "مكتبة aqdefreader — مكتبة aqdefreader للغة APL للغة APL",
-  "description": "مكتبة aqdefreader للغة APL. كلمات عربية للغة APL تلف حزمة aqdefreader.",
-  "entry": "aqdefreader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aqdefreader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aqdefreader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aqdefreader"
+ "name": "aqdefreader",
+ "package": "aqdefreader",
+ "version": "1.0.0",
+ "title": "مكتبة aqdefreader للغة APL",
+ "description": "مكتبة aqdefreader للغة APL. كلمات عربية للغة APL تلف حزمة aqdefreader.",
+ "entry": "aqdefreader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aqdefreader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aqdefreader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aqdefreader"
 }
