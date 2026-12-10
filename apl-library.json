@@ -3,7 +3,7 @@
  "package": "aqdefreader",
  "version": "1.0.0",
  "title": "مكتبة aqdefreader للغة APL",
- "description": "مكتبة aqdefreader للغة APL. كلمات عربية للغة APL تلف حزمة aqdefreader.",
+ "description": "قراءة ملفات DFQ بصيغة Q-DAS بأسماء عربية: الخصائص، وآخر قياساتها، وبياناتها.",
  "entry": "aqdefreader_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
